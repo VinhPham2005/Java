@@ -1,0 +1,1 @@
+{"name":"Local: bai143_xau_con_lon_nhat","url":"d:\\Java\\bai143_xau_con_lon_nhat.java","tests":[{"id":1755877116023,"input":"ababba","output":""},{"id":1755877804573,"input":"abbcbccacbbcbaaba","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Java\\bai143_xau_con_lon_nhat.java","group":"local","local":true}

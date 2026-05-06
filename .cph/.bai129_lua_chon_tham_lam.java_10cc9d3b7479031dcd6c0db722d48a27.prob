@@ -1,0 +1,1 @@
+{"name":"Local: bai129_lua_chon_tham_lam","url":"d:\\Java\\bai129_lua_chon_tham_lam.java","tests":[{"id":1755704774771,"input":"3 20","output":""},{"id":1755704780405,"input":"2 900","output":""},{"id":1755704784666,"input":"3 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Java\\bai129_lua_chon_tham_lam.java","group":"local","local":true}

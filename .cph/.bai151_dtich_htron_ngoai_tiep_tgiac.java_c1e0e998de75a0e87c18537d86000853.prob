@@ -1,0 +1,1 @@
+{"name":"Local: bai151_dtich_htron_ngoai_tiep_tgiac","url":"/media/vinh/Data/Java/bai151_dtich_htron_ngoai_tiep_tgiac.java","tests":[{"id":1756006213238,"input":"3\n0 0 0 5 0 199\n1 1 1 1 1 1\n0 0 0 5 5 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/vinh/Data/Java/bai151_dtich_htron_ngoai_tiep_tgiac.java","group":"local","local":true}

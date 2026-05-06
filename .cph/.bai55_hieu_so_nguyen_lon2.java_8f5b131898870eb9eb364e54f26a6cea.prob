@@ -1,0 +1,1 @@
+{"name":"Local: bai55_hieu_so_nguyen_lon2","url":"d:\\Java\\bai55_hieu_so_nguyen_lon2.java","tests":[{"id":1755414068897,"input":"000123456789012345678901234567890\n00000000000000001234567890","output":"123456789012345678900000000000"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Java\\bai55_hieu_so_nguyen_lon2.java","group":"local","local":true}

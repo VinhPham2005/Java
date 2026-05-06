@@ -1,0 +1,1 @@
+{"name":"Local: bai74_tinh_thu_nhap_giao_vien","url":"d:\\Java\\bai74_tinh_thu_nhap_giao_vien.java","tests":[{"id":1755582432901,"input":"HP04\nTran Quoc Huy\n1578000","output":"HP04 Tran Quoc Huy 4 900000 7212000"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Java\\bai74_tinh_thu_nhap_giao_vien.java","group":"local","local":true}

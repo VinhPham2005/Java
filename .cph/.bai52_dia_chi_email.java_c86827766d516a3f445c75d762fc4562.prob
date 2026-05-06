@@ -1,0 +1,1 @@
+{"name":"Local: bai52_dia_chi_email","url":"d:\\Java\\bai52_dia_chi_email.java","tests":[{"id":1755334798494,"input":"4\n    nGUYEn    quaNG   vInH  \n   tRan   thi THU    huOnG\n   nGO   quoC  VINH\n lE            tuAn    aNH","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Java\\bai52_dia_chi_email.java","group":"local","local":true}

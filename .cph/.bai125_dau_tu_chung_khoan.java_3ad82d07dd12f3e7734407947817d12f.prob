@@ -1,0 +1,1 @@
+{"name":"Local: bai125_dau_tu_chung_khoan","url":"d:\\Java\\bai125_dau_tu_chung_khoan.java","tests":[{"id":1755650579075,"input":"2\n7\n100 80 60 70 60 75 85\n7\n100 85 60 70 60 75 100","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Java\\bai125_dau_tu_chung_khoan.java","group":"local","local":true}

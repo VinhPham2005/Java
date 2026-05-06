@@ -1,0 +1,1 @@
+{"name":"Local: bai120_kiem_tra_day_ngoac_dung","url":"d:\\Java\\bai120_kiem_tra_day_ngoac_dung.java","tests":[{"id":1755598303114,"input":"2\n[()]{}{[()()]()}\n[(])","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Java\\bai120_kiem_tra_day_ngoac_dung.java","group":"local","local":true}
